@@ -17,4 +17,5 @@
     - バナー画像  
             [study-ai](http://study-ai.com/jdla/)  
             ![alt](http://ai999.careers/bnr_jdla.png)
-
+- 所感  
+   この単元は十分に高得点が期待できる範囲であるため、演習をしっかりこなして計算ミスを無くすように注力したい。
