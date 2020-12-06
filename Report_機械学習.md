@@ -17,7 +17,7 @@ Lasso回帰はリッジ回帰と違って不要と判断される説明変数の
 パラメータは切片と、重みであり、平均二乗誤差を最小とするパラメータを探索することで、解くことが可能である。平均二乗誤差は既知のデータと、未知のパラメータにより構成され、最小二乗法により平均二乗誤差の勾配が0になる点を探せばよい。  
 
 - 演習結果  
-
+[ノートブック](https://github.com/machiguchi-masaki/study-ai/blob/master/np_regression.ipynb)　　
 
 ## 非線形回帰モデル  
 - 要点  
@@ -33,6 +33,7 @@ Lasso回帰はリッジ回帰と違って不要と判断される説明変数の
 別セクションに調査内容を整理  
 
 - 演習結果  
+[ノートブック](https://github.com/machiguchi-masaki/study-ai/blob/master/np_regression.ipynb)  
 
 ## ロジスティク回帰モデル  
 - 要点  
@@ -42,6 +43,7 @@ Lasso回帰はリッジ回帰と違って不要と判断される説明変数の
 データは固定化し、パラメータ（確率）を変化させる、尤度関数を最大化するようなパラメータを選ぶ、最尤推定にて解く。  
 
 - 演習結果  
+[ノートブック](https://github.com/machiguchi-masaki/study-ai/blob/master/np_logistic_regression.ipynb)  
 
 ## 主成分分析  
 - 要点  
@@ -50,12 +52,14 @@ Lasso回帰はリッジ回帰と違って不要と判断される説明変数の
 元のデータの分散共分散行列の固有値と固有ベクトルが解となる  
 
 - 演習結果  
-
+[ノートブック](https://github.com/machiguchi-masaki/study-ai/blob/master/np_pca.ipynb)  
 
 ## アルゴリズム  
 - 要点  
 
 - 演習結果  
+[ノートブック](https://github.com/machiguchi-masaki/study-ai/blob/master/np_kmeans.ipynb)  
+[ノートブック](https://github.com/machiguchi-masaki/study-ai/blob/master/np_knn.ipynb)  
 
 ## SVM  
 - 要点  
@@ -68,4 +72,4 @@ Lasso回帰はリッジ回帰と違って不要と判断される説明変数の
   - そのマージンに対して，他の全てのベクトルと超平面の距離が離れていること  
 [参考_サポートベクターマシンの詳しい理論的な解説について](https://kenyu-life.com/2019/03/26/svm_detail/)  
 - 演習結果  
-
+[ノートブック](https://github.com/machiguchi-masaki/study-ai/blob/master/np_svn.ipynb)  
